@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: MySpringBootApp
+  datasource:
+    url: jdbc:sqlite:movieflix.db
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  flyway:
+    enabled: false
+  security:
+    user:
+      name: user
+      password: password
